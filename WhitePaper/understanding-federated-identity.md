@@ -214,30 +214,23 @@ However, symmetry is not a requirement: organisation A may allow login with the 
 
 
 
-### 2.5.5 Federation Types: Geolocation of Participants, national / international Federations
+### 2.5.5 Federation scope and jurisdiction
 
-inside a single jurisdiction vs. cross-jurisdictional
+A federation can operate within one country or connect organizations in several countries. Through an interfederation, users can sign in to a service in another country with their institutional account. eduGAIN, for example, connects member identity federations so that their participating institutions and services can work across borders. [eduGAIN participation guide](https://edugain.org/participants/how-to-use-edugain/)
 
-### 2.5.6 Federation Types: closed versus open Federations
+For an EO service, the country in which the user signs in is only one part of the picture. The service operator should identify who processes identity attributes and in which jurisdictions. This includes the identity provider, any broker, and the receiving service. Chapter 4 discusses the data-protection questions that follow from those flows. [Policy, legal and compliance considerations](challenges-and-solutions.md)
 
-bilateral, trilateral, ... - fixed number of participants. allows to establish a federation contract between participants to define federation details, responsibilities, ...
+### 2.5.6 Closed membership and admission under common rules
 
-open Federations: e.g. national research Identity Federations, eduGAIN: participating IdPs and SPs changes over time
-contract between all participants is not feasible
--> Solution: 
+A closed federation has a defined group of participants. A small group can agree directly on which identities to recognize, which attributes to share, who operates each component, and how to suspend or end participation.
 
-### 2.5.7 Federation Types: Roles and Symmetry
+A federation with changing membership uses common admission rules. An operator can register or remove participants under those rules and distribute updated trust information, such as federation metadata. In eduGAIN, identity and service providers take part through a member federation. Each member federation handles their registration under its own procedures. [eduGAIN participation guide](https://edugain.org/participants/how-to-use-edugain/)
 
+### 2.5.7 Participant roles and direction of trust
 
+An identity provider authenticates the user. A service provider accepts identity evidence from a trusted source and applies its own access policy. One organization can perform both roles for different services. A broker can also act as a service provider toward an upstream identity provider and as an identity provider toward a downstream service.
 
-
-
-
-
-
-
-
-
+Trust can run in one direction or both. If a service at organization A accepts identities from organization B, B may still choose which external identities its own services accept. Even when both organizations accept each other's identities, their permissions can differ by resource, action, or user group.
 
 ---
 Used and useful references: 
