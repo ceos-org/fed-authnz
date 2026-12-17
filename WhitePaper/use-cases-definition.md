@@ -417,7 +417,6 @@ The current scope covers both organizational and technical tasks needed for fede
 A key objective is to document the end-to-end process so EO service operators can follow it as practical guidance when connecting to research and education federation infrastructure.
 
 
-
 ## 3.6 SSI Decentralised
 
 **S**elf-**S**overeign **I**dentity (SSI) is an approach to digital identity that gives individuals control over the information they use to prove who they are to websites, services, and applications across the web. 
