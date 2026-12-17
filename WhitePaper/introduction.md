@@ -35,7 +35,18 @@ For the CEOS community, federation has the potential to:
 Federation does not imply that CEOS should operate a single central identity system, nor that participating agencies must adopt identical access policies. Data and service providers remain responsible for deciding what an authenticated identity is permitted to do, in accordance with their own mandates, policies, licences, security requirements and applicable legal frameworks. 
 A federated approach must therefore address not only protocols and system architecture, but also trust, governance, attribute exchange, privacy, accountability and cross-jurisdictional compliance.
 
-## 1.3 Purpose & Audience
+## 1.3 Where are we now? what should the future hold? 
+
+Earth Observation (EO) missions produce vast amounts of data, supporting a wide range of stakeholders—including scientists, developers, and decision-makers worldwide. These stakeholders come from diverse institutions such as research centers, government agencies, and commercial organizations, each requiring access to different datasets and services.
+
+EO data usage is often not centered around a specific mission, but rather around an application that benefits from sourcing any type of EO data that supports its purpose. The most user-centric approach would allow users to access as much data as possible from their home institution. In reality, however, the diversity of EO missions results in different data collections spread across platforms and agencies, leading to complex authorization scenarios and fragmented access control. Currently, authorization is handled locally by the data's host, often based on varying attributes. These differences can stem from political decisions—for example, European Commission (Copernicus Programme) versus ESA policies (EO Science missions), or GDPR versus U.S. data governance frameworks.
+
+All of this contributes to a highly inconsistent user experience. Different datasets and services require different login flows, creating a landscape where scientists and stakeholders often spend as much time navigating and managing access as they do actually using the data. This time could be better invested in analysis and application if the data landscape were more streamlined.
+Federation offers a way forward: it facilitates collaboration and shifts the focus toward actual EO data usage by simplifying inter-organizational access. However, it also introduces challenges, particularly around legal and compliance issues.
+
+The use cases collected in this White Paper provide a basis for examining practical requirements and lessons from different approaches. They should not be read as evidence that a common CEOS-wide federation is already in place. Looking ahead, shared requirements, targeted demonstrations and comparison of benefits, costs and constraints could help agencies assess feasible next steps. The objective is to make collaboration and EO data use easier while retaining each provider's responsibility for its resources and access policies.
+
+## 1.4 Purpose & Audience
 
 This White Paper provides a common reference for examining federated authentication and authorization in the CEOS EO ecosystem. It is intended to connect current agency experience and practical use cases with the broader interoperability objectives of CEOS and WGISS.
 
@@ -51,17 +62,6 @@ The White Paper is not intended to prescribe a single architecture or replace th
 
 The intended audience includes CEOS agencies and partners, EO data and service providers, platform operators, developers and system architects, together with those responsible for identity management, security, policy and programme coordination, supporting informed decisions and identifying opportunities for further cooperation.
 By bringing these perspectives together, the White Paper aims to support a practical path from isolated authentication systems towards trusted, interoperable access to distributed EO data and services—while preserving the autonomy and policy responsibilities of each participating organisation.
-
-
-## 1.4 Where are we now? what should the future hold? 
-Earth Observation (EO) missions produce vast amounts of data, supporting a wide range of stakeholders—including scientists, developers, and decision-makers worldwide. These stakeholders come from diverse institutions such as research centers, government agencies, and commercial organizations, each requiring access to different datasets and services.
-
-EO data usage is often not centered around a specific mission, but rather around an application that benefits from sourcing any type of EO data that supports its purpose. The most user-centric approach would allow users to access as much data as possible from their home institution. In reality, however, the diversity of EO missions results in different data collections spread across platforms and agencies, leading to complex authorization scenarios and fragmented access control. Currently, authorization is handled locally by the data's host, often based on varying attributes. These differences can stem from political decisions—for example, European Commission (Copernicus Programme) versus ESA policies (EO Science missions), or GDPR versus U.S. data governance frameworks.
-
-All of this contributes to a highly inconsistent user experience. Different datasets and services require different login flows, creating a landscape where scientists and stakeholders often spend as much time navigating and managing access as they do actually using the data. This time could be better invested in analysis and application if the data landscape were more streamlined.
-Federation offers a way forward: it facilitates collaboration and shifts the focus toward actual EO data usage by simplifying inter-organizational access. However, it also introduces challenges, particularly around legal and compliance issues.
-
-The use cases collected in this White Paper provide a basis for examining practical requirements and lessons from different approaches. They should not be read as evidence that a common CEOS-wide federation is already in place. Looking ahead, shared requirements, targeted demonstrations and comparison of benefits, costs and constraints could help agencies assess feasible next steps. The objective is to make collaboration and EO data use easier while retaining each provider's responsibility for its resources and access policies.
 
 
 ---
